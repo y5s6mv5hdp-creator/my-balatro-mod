@@ -1,0 +1,17 @@
+{
+  "id": "myfirstmod",
+  "name": "my first mod",
+  "author": [
+    "NORTHERN STAR"
+  ],
+  "description": "Custom jokers created with Joker Forge",
+  "prefix": "myfirstm",
+  "main_file": "main.lua",
+  "version": "1.0.0",
+  "priority": 0,
+  "badge_colour": "f60404",
+  "badge_text_colour": "000000",
+  "dependencies": [
+    "Steamodded (>=1.0.0~BETA-0827c)"
+  ]
+}
