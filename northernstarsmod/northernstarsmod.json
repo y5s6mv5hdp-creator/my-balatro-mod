@@ -1,0 +1,17 @@
+{
+  "id": "northernstarsmod",
+  "name": "NORTHERN STAR's mod",
+  "author": [
+    "NORTHERN STAR"
+  ],
+  "description": "Custom jokers created with Joker Forge and stuff",
+  "prefix": "northern",
+  "main_file": "main.lua",
+  "version": "1.0.0",
+  "priority": 0,
+  "badge_colour": "f60404",
+  "badge_text_colour": "000000",
+  "dependencies": [
+    "Steamodded (>=1.0.0~BETA-0827c)"
+  ]
+}
